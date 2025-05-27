@@ -27,6 +27,7 @@ This solution empowers Customers and Partners to enhance Edge Delivery Storefron
       * OpenGraph meta tags
       * Structured product data (e.g. LD+JSON) including high frequency data (see above)
       * Basic product markup (for the visible PDP markup) with publicly available information, according to these criteria:
+
         ![image](https://github.com/user-attachments/assets/f8b324f5-2646-4c39-9cb3-30e224275ade)
 
   * If your catalog is very large, we recommend rendering only the top x products with regard to visits / purchases to not exceed the page [limit](https://www.aem.live/docs/limits#number-of-pages-per-site). For all other products, you can fallback to folder mapping.
