@@ -144,9 +144,18 @@ index-published-products:
 
   * Update the following section to your configuration, and copy and paste the generated URL in the "url" field below:
 
-    ```js
-    "content": {    "source": {        // Keep your existing content source    },    "overlay": {        "type": "markup",        "url": "https://firefly.azureedge.net/{bucket_id_as_above}-public/public/pdps",        "suffix": ".html"    }}
-    ```
+```js
+"content": {
+    "source": {
+        // Keep your existing content source
+    },
+    "overlay": {
+        "type": "markup",
+        "url": "https://firefly.azureedge.net/{bucket_id_as_above}-public/public/pdps",
+        "suffix": ".html"
+    }
+}
+```
 
   * After configuring the overlay, you can disable folder mapping for product pages by removing the corresponding folder mapping configuration. NOTE: If you have a very large catalog, we recommend to keep folder mapping enabled for product pages that will not be rendered by this service.
 
