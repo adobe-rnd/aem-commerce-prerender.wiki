@@ -74,6 +74,10 @@ This solution empowers Customers and Partners to enhance Edge Delivery Storefron
       * HLX\_LOCALES: comma-separated list of locales, which prefix store URLs (i.e. in case of us, "/us/products/product-1234"). If null, no prefix will be considered in building URLs.
       * Un-comment the triggers and rules section.
   * Look through the project code and search for the "TODO" keyword. Adjust these parts of the code to your project. In particular make sure that:
+      * Structured data contains correct gtin values.
+      * Variant axes correspond to schema.org types.
+      * Additional structured data is added (e.g. ratings and reviews).
+      * We recommend to also update the E2E tests accordingly.
       * Implementation of mapLocale method was adjusted for your multi store use case.
           * Example implementation:
         <!-- end list -->
@@ -100,12 +104,6 @@ function mapLocale(locale, context) {
   }
 }
 ```
-
-
-      * Structured data contains correct gtin values.
-      * Variant axes correspond to schema.org types.
-      * Additional structured data is added (e.g. ratings and reviews).
-      * We recommend to also update the E2E tests accordingly.
   * Additionally we recommend that you setup log forwarding according to the [documentation](https://developer.adobe.com/app-builder/docs/guides/application_logging/) to store and track all log messages of your SSG actions within your own infrastructure.
   * Download the stage configuration JSON from your project in Developer Console and run "aio app use {configurationFileName}" in your project folder. You're now set to run CLI commands like "aio app dev" to run the project locally or "aio app deploy" to deploy it on your staging namespace.
 
