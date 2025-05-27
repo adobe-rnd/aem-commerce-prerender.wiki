@@ -128,6 +128,16 @@ This solution empowers Customers and Partners to enhance Edge Delivery Storefron
 
 # Testing, Monitoring and Ops
 
+This section is related to the specific tools to test and monitor the SSG flow as well as to debug any issues.
+
+## Online Tools
+
+ * Storage Bucket Explorer (Alpha)
+   This is a tool to explore what's inside the storage bucket where the rendered markup is stored and from where its served to the Helix Infrastructure. Usage: just provide the Namespace and Auth params (from the Env vars/Adobe I/O project json file) and proceed.
+   You will find csv files with the list of crawled products (from Catalog Service) and .html files with the actual markup.
+
+## CLI Tools
+
 In the tools/ folder, there are scripts for troubleshooting and monitoring the polling and change detection activity, specifically:
 
   * refresh-pdps.js
