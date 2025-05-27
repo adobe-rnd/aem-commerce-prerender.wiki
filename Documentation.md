@@ -101,6 +101,7 @@ function mapLocale(locale, context) {
 }
 ```
 
+
       * Structured data contains correct gtin values.
       * Variant axes correspond to schema.org types.
       * Additional structured data is added (e.g. ratings and reviews).
