@@ -26,7 +26,7 @@ This solution empowers Customers and Partners to enhance Edge Delivery Storefron
   * We recommend to use SSG to render only the following data:
       * OpenGraph meta tags
       * Structured product data (e.g. LD+JSON) including high frequency data (see above)
-      * Basic product markup (for the visible PDP markup) with publicly available information, according to these criteria: ![image](https://github.com/user-attachments/assets/f8b324f5-2646-4c39-9cb3-30e224275ade)
+      * Basic product markup (for the visible PDP markup) with publicly available information, according to these criteria: we recommend to fetch client-side all the volatile data that is not statically rendered, as well as the data that changes frequently, like price and stock qty, although this is statically rendered and injected as structured data, as follows: ![image](https://github.com/user-attachments/assets/f8b324f5-2646-4c39-9cb3-30e224275ade)
 
   * If your catalog is very large, we recommend rendering only the top x products with regard to visits / purchases to not exceed the page [limit](https://www.aem.live/docs/limits#number-of-pages-per-site). For all other products, you can fallback to folder mapping.
   * Do not render any of the following:
