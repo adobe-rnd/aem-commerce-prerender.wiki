@@ -13,7 +13,7 @@ This solution empowers Customers and Partners to enhance Edge Delivery Storefron
 
 # When SSG of Product Pages is needed
 
-  * Using [folder mapping](https://www.aem.live/developer/folder-mapping) for displaying product detail pages has disadvantages:
+  * [Folder Mapping](https://www.aem.live/developer/folder-mapping) is deprecated. Please contact us if you have a use case for folder mapping, we will help to find the best solution. Existing projects using folder mapping may need to migrate to a different solution in the future. For projects currently using folder mapping in product detail pages, there are few disadvantages:
       * Supports only soft 404s instead of real HTTP 404 responses. If not implemented correctly, this can negatively affect index-ability.
       * Response from the server is basically the same for every folder mapped page. All data is added to the page using JavaScript.
   * Some services require that product detail pages return data in the initial server response:
