@@ -77,8 +77,8 @@ This solution empowers Customers and Partners to enhance Edge Delivery Storefron
       * Implementation of mapLocale method was adjusted for your multi store use case.
           * Example implementation:
         <!-- end list -->
-        ```js
-        function mapLocale(locale, context) {
+```js
+function mapLocale(locale, context) {
   // Compare the locale against the list of available locales from HLX_LOCALES
   if (!locale || !context.allowedLocales.includes(locale)) {
     // If the locale is not allowed, the action should fail so that the page is not published to Edge Delivery
@@ -99,7 +99,7 @@ This solution empowers Customers and Partners to enhance Edge Delivery Storefron
     }
   }
 }
-        ```
+```
       * Structured data contains correct gtin values.
       * Variant axes correspond to schema.org types.
       * Additional structured data is added (e.g. ratings and reviews).
