@@ -182,7 +182,7 @@ In the tools/ folder, there are scripts for troubleshooting and monitoring the p
 
       * In case of a mismatch, it is advised to check the logs and statistics of the service, by using [Adobe I/O cli](https://developer.adobe.com/runtime/docs/guides/getting-started/activations/) tool and looking at the invocation results - which are quite descriptive, as well as `download-poller-stats.js`, to have more specific insights on the nature of the issue (whether it's a failed publish task, for example).
 
-        ```js
+```js
     "result": {
     "elapsed": 13001,
     "state": "completed",
@@ -231,7 +231,7 @@ In the tools/ folder, there are scripts for troubleshooting and monitoring the p
         }
     }
 }
-        ```
+```
 
 # Setting up cron jobs in App Builder
 
