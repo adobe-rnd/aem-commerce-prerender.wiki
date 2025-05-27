@@ -11,7 +11,7 @@ This solution empowers Customers and Partners to enhance Edge Delivery Storefron
   * Reliable Merchant Center Data: Provides accurate and readily available product information for Google Merchant Center.
   * Improved Page Performance: Depending on the implementation, can lead to faster page load times as essential content is delivered immediately by the server, thus reducing the number of fetch/XHR requests in the frontend.
 
-# When SSG of Product Pages is needed
+# When Static Rendering of Product Pages is needed
 
   * [Folder Mapping](https://www.aem.live/developer/folder-mapping) is deprecated. Please contact us if you have a use case for folder mapping, we will help to find the best solution. Existing projects using folder mapping may need to migrate to a different solution in the future. For projects currently using folder mapping in product detail pages, there are few disadvantages:
       * Supports only soft 404s instead of real HTTP 404 responses. If not implemented correctly, this can negatively affect index-ability.
@@ -23,7 +23,7 @@ This solution empowers Customers and Partners to enhance Edge Delivery Storefron
       * Follow [https://experienceleague.adobe.com/developer/commerce/storefront/seo/metadata/](https://experienceleague.adobe.com/developer/commerce/storefront/seo/metadata/) to automatically create a metadata sheet which will be rendered into pages by the Edge Delivery content pipeline. This is only recommended if your products don't change frequently as changes to the sheet will invalidate the cache of all your folder mapped pages.
       * Work with your Adobe VIP team to apply static site generation of PDPs using the generic Adobe implementation. We recommend this approach if your implementation is very close to the out of the box Edge Delivery storefront.
       * Setup your own AppBuilder project based on [https://github.com/adobe-rnd/aem-commerce-ssg](https://github.com/adobe-rnd/aem-commerce-ssg) to generate PDPs. We recommend this approach if you require customizations such as rendering custom data or fetching data from custom APIs.
-  * We recommend to use SSG to render only the following data:
+  * We recommend to use static generation to render only the following data:
       * OpenGraph meta tags
       * Structured product data (e.g. LD+JSON) including high frequency data (see above)
       * Basic product markup (for the visible PDP markup) with publicly available information, according to these criteria: we recommend to fetch client-side all the volatile data that is not statically rendered, as well as the data that changes frequently, like price and stock qty, although this is statically rendered and injected as structured data, as follows: ![image](https://github.com/user-attachments/assets/f8b324f5-2646-4c39-9cb3-30e224275ade)
@@ -104,7 +104,7 @@ function mapLocale(locale, context) {
   }
 }
 ```
-  * Additionally we recommend that you setup log forwarding according to the [documentation](https://developer.adobe.com/app-builder/docs/guides/application_logging/) to store and track all log messages of your SSG actions within your own infrastructure.
+  * Additionally we recommend that you setup log forwarding according to the [documentation](https://developer.adobe.com/app-builder/docs/guides/application_logging/) to store and track all log messages of your actions within your own infrastructure.
   * Download the stage configuration JSON from your project in Developer Console and run "aio app use {configurationFileName}" in your project folder. You're now set to run CLI commands like "aio app dev" to run the project locally or "aio app deploy" to deploy it on your staging namespace.
 
 # Configure Edge Delivery Project
@@ -168,7 +168,7 @@ index-published-products:
 
 # Testing, Monitoring and Ops
 
-This section is related to the specific tools to test and monitor the SSG flow as well as to debug any issues.
+This section is related to the specific tools to test and monitor the polling and rendering flow as well as to debug any issues.
 
 ## Online Tools
 
