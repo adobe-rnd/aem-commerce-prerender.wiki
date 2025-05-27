@@ -1,1 +1,1 @@
-[docs](/Documentation)
+Go to the [Documentation](./Documentation)
