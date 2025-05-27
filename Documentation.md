@@ -179,15 +179,6 @@ This section is related to the specific tools to test and monitor the polling an
 
 In the tools/ folder, there are scripts for troubleshooting and monitoring the polling and change detection activity, specifically:
 
-  * refresh-pdps.js
-    As per all the included dev tooling, ensure you have the required environment variables set in your .env file:
-    AIO\_RUNTIME\_NAMESPACE=\<your\_namespace\>
-    AIO\_RUNTIME\_AUTH=\<your\_auth\_key\>
-    This script forces a full cold-start of the product change detector, by performing the following sequence of operations: 1) stop the service 2) once stopped, clear the state (which contains the list of SKUs processed and tracked) 3) restart the service.
-    CLI args/options:
-    \-d, --debug Additionally prints out the state (optional)
-    \-s, --stores \<us,en,uk,...\> Comma separated list of locales to clear the state for (required)
-
   * Roll back PDPs (disaster recovery scenario)
     In case the poller has published pages that should not be accessible (nor indexed), it is important to act promptly in order to get them removed and prevent indexing by search engines, by triggering a bulk unpublish job in the AEM Admin API. It's possible to generate the request body for the job with a one-line command (requires the cli util `jq` ):
 
