@@ -132,8 +132,7 @@ This section is related to the specific tools to test and monitor the SSG flow a
 
 ## Online Tools
 
- * Storage Bucket Explorer (Alpha)
-   This is a tool to explore what's inside the storage bucket where the rendered markup is stored and from where its served to the Helix Infrastructure. Usage: just provide the Namespace and Auth params (from the Env vars/Adobe I/O project json file) and proceed.
+ * [Storage Bucket Explorer](https://245265-filesexplorer.adobeio-static.net/) (Alpha): this is a tool to explore what's inside the storage bucket where the rendered markup is persisted and from where its served to the Helix infrastructure (that picks it up during the preview phase). Usage: just provide the Namespace and Auth params (from the Env vars/Adobe I/O project json file) and hit "Connect".
    You will find csv files with the list of crawled products (from Catalog Service) and .html files with the actual markup.
 
 ## CLI Tools
