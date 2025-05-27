@@ -116,9 +116,24 @@ function mapLocale(locale, context) {
 
   * The polling service requires a list of published products to re-publish and unpublish product paged. Please create an 'published-products-index' index by adding the following index definition to the config service using the [admin API](https://www.aem.live/docs/admin.html#schema/IndexConfig).
 
-    ```yml
-    index-published-products:    # adjust paths based on your specific requirements (i.e. locale, routes, ...)    target: s3://published-products-index.json    include:      - 'products/**'    properties:      sku:        select: head > meta[name="sku"]        value: attribute(el, "content")      last-modified:        select: none        value: parseTimestamp(headers["last-modified"], "ddd, DD MMM YYYY hh:mm:ss GMT")      # for benchmarking in the AppBuilder action      product-last-modified:        select: head > meta[name="x-cs-lastModifiedAt"]        value: parseTimestamp(attribute(el, "content"), "YYYY-MM-DDTHH:mm:ss.SSSZ")
-    ```
+```yml
+index-published-products:
+  # adjust paths based on your specific requirements (i.e. locale, routes, ...)
+  target: s3://published-products-index.json
+  include:
+    - 'products/**'
+  properties:
+    sku:
+      select: head > meta[name="sku"]
+      value: attribute(el, "content")
+    last-modified:
+      select: none
+      value: parseTimestamp(headers["last-modified"], "ddd, DD MMM YYYY hh:mm:ss GMT")
+    # for benchmarking in the AppBuilder action
+    product-last-modified:
+      select: head > meta[name="x-cs-lastModifiedAt"]
+      value: parseTimestamp(attribute(el, "content"), "YYYY-MM-DDTHH:mm:ss.SSSZ")
+```
 
   * The API to interact with the config bus is documented in [https://www.aem.live/docs/admin.html\#tag/siteConfig](https://www.aem.live/docs/admin.html#tag/siteConfig). You can either use a terminal tool of your choice (e.g. curl) or [https://labs.aem.live/tools/admin-edit](https://labs.aem.live/tools/admin-edit) to interact with the API.
 
