@@ -25,8 +25,10 @@ This solution empowers Customers and Partners to enhance Edge Delivery Storefron
       * Setup your own AppBuilder project based on [https://github.com/adobe-rnd/aem-commerce-ssg](https://github.com/adobe-rnd/aem-commerce-ssg) to generate PDPs. We recommend this approach if you require customizations such as rendering custom data or fetching data from custom APIs.
   * We recommend to use SSG to render only the following data:
       * OpenGraph meta tags
-      * Structured product data (e.g. LD+JSON)
-      * Basic product markup with publicly available information
+      * Structured product data (e.g. LD+JSON) including high frequency data
+      * Basic product markup with publicly available information, follwing these criteria:
+      ![image](https://github.com/user-attachments/assets/f8b324f5-2646-4c39-9cb3-30e224275ade)
+
   * If your catalog is very large, we recommend rendering only the top x products with regard to visits / purchases to not exceed the page [limit](https://www.aem.live/docs/limits#number-of-pages-per-site). For all other products, you can fallback to folder mapping.
   * Do not render any of the following:
       * Data that is specific or only visible to logged in customers (e.g. dynamic pricing).
