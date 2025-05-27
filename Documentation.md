@@ -78,11 +78,27 @@ This solution empowers Customers and Partners to enhance Edge Delivery Storefron
           * Example implementation:
         <!-- end list -->
         ```js
-        function mapLocale(locale, context) {  // Compare the locale against the list of available locales from HLX_LOCALES  if (!locale || !context.allowedLocales.includes(locale)) {    // If the locale is not allowed, the action should fail so that the page is not published to Edge Delivery    throw new Error('Unsupported locale')  }
-
-          // If you're using a dedicated config file per locale:  return {    locale,    configName: [locale, context.configName].join('/'),  }
-
-          // Otherwise, if you keep the same config file for all locales, but only overwrite the store code:  return {    locale,    configOverrides: {      'commerce.headers.cs.Magento-Store-Code': locale,    }  }}
+        function mapLocale(locale, context) {
+  // Compare the locale against the list of available locales from HLX_LOCALES
+  if (!locale || !context.allowedLocales.includes(locale)) {
+    // If the locale is not allowed, the action should fail so that the page is not published to Edge Delivery
+    throw new Error('Unsupported locale')
+  }
+ 
+  // If you're using a dedicated config file per locale:
+  return {
+    locale,
+    configName: [locale, context.configName].join('/'),
+  }
+ 
+  // Otherwise, if you keep the same config file for all locales, but only overwrite the store code:
+  return {
+    locale,
+    configOverrides: {
+      'commerce.headers.cs.Magento-Store-Code': locale,
+    }
+  }
+}
         ```
       * Structured data contains correct gtin values.
       * Variant axes correspond to schema.org types.
