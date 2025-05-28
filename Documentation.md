@@ -49,7 +49,7 @@ This solution empowers Customers and Partners to enhance Edge Delivery Storefron
 
 # Setup and Deploy AppBuilder project
 
-  * Follow steps 1-3 from [https://developer.adobe.com/app-builder/docs/getting\_started/first\_app/](https://developer.adobe.com/app-builder/docs/getting_started/first_app/) to setup a new AppBuilder project in the Adobe Developer console.
+  * Follow steps 1-3 from [https://developer.adobe.com/app-builder/docs/getting\_started/first\_app/](https://developer.adobe.com/app-builder/docs/getting_started/first_app/) to setup a new AppBuilder project in the Adobe Developer console, until you are signed in from the CLI.
   * Instead of creating a new project, you can re-use the existing project as a starting point. Go to [https://github.com/adobe-rnd/aem-commerce-ssg](https://github.com/adobe-rnd/aem-commerce-ssg) and create a fork in your GitHub organisation.
   * Clone your fork and open it in your favourite code editor.
       * Go to the repository settings and under "Secrets and variables → Actions" add the following secrets:
