@@ -227,9 +227,9 @@ In the tools/ folder, there are scripts for troubleshooting and monitoring the p
       * Usage:
         Ensure you have the required env vars configured (in .env file):
         ```bash
-        COMMERCE\_STORE\_CODE=\<your\_store\_code\>
-        COMMERCE\_STORE\_URL=\<your\_store\_url\>
-        COMMERCE\_CONFIG\_NAME=\<your\_config\_name\>
+        COMMERCE_STORE_CODE=<your_store_code>
+        COMMERCE_STORE_URL=<your_store_url>
+        COMMERCE_CONFIG_NAME=<your_config_name>
         ````
 
         Then, run the script using Node.js: `node check-products-count.js`
