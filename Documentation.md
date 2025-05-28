@@ -166,7 +166,7 @@ index-published-products:
   * The rollout of PDPs might be required after the storefront is live and running, for example in order to refresh the pages to reflect changes that by design are not considered as a change in the Product model. See [Test, Monitoring and Ops](https://www.google.com/search?q=%23testing-monitoring-and-ops) for details.
   * The indexing process usually takes between 10-30 minutes, but in the first cold start it should be faster. You can check if the index was created by simply navigating to [https://store-base-url/published-product-index.json.](https://www.google.com/search?q=https://store-base-url/published-product-index.json.) Once it's ready, you can proceed with the next steps.
 
-# Testing, Monitoring and Ops
+# Ops
 
 This section is related to the specific tools to test and monitor the polling and rendering flow as well as to debug any issues.
 All the tools depend on a pair of common environment variables in order to connect to AppBuilder:
@@ -290,6 +290,9 @@ In the tools/ folder, there are scripts for troubleshooting and monitoring the p
     }
 }
 ```
+
+## Observability
+ [TBD]
 
 # Setting up cron jobs in App Builder
 
