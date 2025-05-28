@@ -210,14 +210,16 @@ In the tools/ folder, there are scripts for troubleshooting and monitoring the p
       * Usage:
         Ensure you have the required environment variables set in your .env file.
 
+        ```bash        
         Usage: `node download-poller-stats.js [options]`
 
         Options:
-        \-d, --date \<YYYY-MM-DD\>             Select data for a specific day. If not provided, defaults to today's date
-        \-c, --chart \<chart\_filename.svg\>    Generate a chart from the data, showing latency distribution and
+        -d, --date <YYYY-MM-DD>             Select data for a specific day. If not provided, defaults to today's date
+        -c, --chart <chart_filename.svg>    Generate a chart from the data, showing latency distribution and
         correlation with other factors. In addition, generate a JSON file with corresponding data series.
-        \-h, --help                          Display help for cli tool
-        \-f, --file \<records\_filename.{csv,json}\> The filename to save the records to; JSON and CSV formats are supported.
+        -h, --help                          Display help for cli tool
+        -f, --file <records_filename.{csv,json}> The filename to save the records to; JSON and CSV formats are supported.
+        ```
 
   * check-products-count.js
     This script checks the product count consistency between the `published-products-index` and the Adobe Commerce store.
