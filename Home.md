@@ -1,5 +1,4 @@
-Go to:
-* [Documentation](./Documentation)
+Go to [Getting Started](./Documentation)
 
 # Summary
 
